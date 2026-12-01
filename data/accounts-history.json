@@ -16,12 +16,68 @@
     "netChangePct": 0.6162527194462086
   },
   {
+    "month": "2025-01",
+    "totalAccounts": 13242849,
+    "age20to30Accounts": 1584848,
+    "age20to30SharePct": 11.967575859242977,
+    "netChangeAccounts": null,
+    "netChangePct": null
+  },
+  {
+    "month": "2025-02",
+    "totalAccounts": 13313743,
+    "age20to30Accounts": 1610894,
+    "age20to30SharePct": 12.09948246710185,
+    "netChangeAccounts": 70894,
+    "netChangePct": 0.535337977500161
+  },
+  {
+    "month": "2025-03",
+    "totalAccounts": 13362492,
+    "age20to30Accounts": 1630356,
+    "age20to30SharePct": 12.200987660086158,
+    "netChangeAccounts": 48749,
+    "netChangePct": 0.36615548309741897
+  },
+  {
+    "month": "2025-04",
+    "totalAccounts": 13419914,
+    "age20to30Accounts": 1653934,
+    "age20to30SharePct": 12.324475402748483,
+    "netChangeAccounts": 57422,
+    "netChangePct": 0.4297252338860247
+  },
+  {
+    "month": "2025-05",
+    "totalAccounts": 13448452,
+    "age20to30Accounts": 1664967,
+    "age20to30SharePct": 12.380361695160156,
+    "netChangeAccounts": 28538,
+    "netChangePct": 0.21265411984010552
+  },
+  {
+    "month": "2025-06",
+    "totalAccounts": 13480465,
+    "age20to30Accounts": 1677342,
+    "age20to30SharePct": 12.442760691118593,
+    "netChangeAccounts": 32013,
+    "netChangePct": 0.23804226687205166
+  },
+  {
+    "month": "2025-07",
+    "totalAccounts": 13519898,
+    "age20to30Accounts": 1693010,
+    "age20to30SharePct": 12.522357787018807,
+    "netChangeAccounts": 39433,
+    "netChangePct": 0.29251958296689917
+  },
+  {
     "month": "2025-08",
     "totalAccounts": 13567161,
     "age20to30Accounts": 1709556,
     "age20to30SharePct": 12.600690741415981,
-    "netChangeAccounts": null,
-    "netChangePct": null
+    "netChangeAccounts": 47263,
+    "netChangePct": 0.3495810397386112
   },
   {
     "month": "2025-09",
@@ -134,5 +190,13 @@
     "age20to30SharePct": 13.15030906488491,
     "netChangeAccounts": 64168,
     "netChangePct": 0.43464534117403364
+  },
+  {
+    "month": "2026-11",
+    "totalAccounts": 14863566,
+    "age20to30Accounts": 1973349,
+    "age20to30SharePct": 13.27641697826753,
+    "netChangeAccounts": 36097,
+    "netChangePct": 0.24344680808301433
   }
 ]
