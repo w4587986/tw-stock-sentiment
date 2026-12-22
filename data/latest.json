@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:58:00.770Z",
+  "generatedAt": "2026-12-22T20:14:39.543Z",
   "tradingDate": "2026-12-21",
   "sources": {
     "index": {
@@ -33,23 +33,23 @@
     "tpex": {
       "label": "上櫃股票收盤行情",
       "status": "ok",
-      "records": 13694,
+      "records": 13771,
       "endpoint": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
       "message": "由 GitHub Actions 伺服器端取得"
     },
     "marginSummary": {
       "label": "上市融資餘額彙總",
-      "status": "ok",
+      "status": "stale",
       "records": 1,
       "endpoint": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=html&selectType=MS",
-      "message": "融資金額(仟元)彙總列；今日餘額可能於次日調整，前日餘額為較完整確認值。"
+      "message": "來源日期 2026-12-22 與指數交易日 2026-12-21 不一致"
     },
     "daytradeSummary": {
       "label": "上市當沖市場統計",
-      "status": "error",
-      "records": 0,
+      "status": "ok",
+      "records": 1,
       "endpoint": "https://www.twse.com.tw/exchangeReport/TWTB4U2?date=20261221&response=html&stockNo=",
-      "message": "上市當沖市場統計: HTTP 307"
+      "message": "採證交所當沖市場統計表；成交股數占比與買賣成交金額占比分開呈現。"
     },
     "accounts": {
       "label": "投資人開戶統計",
@@ -67,10 +67,10 @@
       "changePct": 2.82
     },
     "breadth": {
-      "advance": 3915,
-      "decline": 1862,
-      "unchanged": 494,
-      "total": 6271,
+      "advance": 3922,
+      "decline": 2121,
+      "unchanged": 556,
+      "total": 6599,
       "coverage": "上市＋上櫃",
       "listed": {
         "market": "上市",
@@ -81,32 +81,39 @@
       },
       "otc": {
         "market": "上櫃",
-        "advance": 2820,
-        "decline": 1657,
-        "unchanged": 389,
-        "examined": 4866
+        "advance": 2827,
+        "decline": 1916,
+        "unchanged": 451,
+        "examined": 5194
       }
     },
     "margin": {
       "status": "ok",
       "label": "上市融資餘額彙總",
       "endpoint": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=html&selectType=MS",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "unit": "新臺幣億元",
-      "todayBalanceYi": 4240.0571,
-      "priorBalanceYi": 4219.72224,
-      "deltaYi": 20.33486,
-      "deltaPct": 0.4819004390203663,
+      "todayBalanceYi": 4243.33126,
+      "priorBalanceYi": 4240.0571,
+      "deltaYi": 3.27416,
+      "deltaPct": 0.07721971480054712,
       "quantityRowAvailable": true,
-      "message": "融資金額(仟元)彙總列；今日餘額可能於次日調整，前日餘額為較完整確認值。"
+      "message": "融資金額(仟元)彙總列；今日餘額可能於次日調整，前日餘額為較完整確認值。",
+      "stale": true
     },
     "daytrade": {
-      "status": "error",
+      "status": "ok",
       "label": "上市當沖市場統計",
       "endpoint": "https://www.twse.com.tw/exchangeReport/TWTB4U2?date=20261221&response=html&stockNo=",
       "date": "2026-12-21",
-      "message": "上市當沖市場統計: HTTP 307",
-      "stale": false
+      "volumeShares": 2620057000,
+      "volumeSharePct": 26.48,
+      "buyAmount": 315230989010,
+      "buyAmountSharePct": 41.82,
+      "sellAmount": 316076889040,
+      "sellAmountSharePct": 41.93,
+      "records": 18,
+      "message": "採證交所當沖市場統計表；成交股數占比與買賣成交金額占比分開呈現。"
     },
     "accounts": {
       "status": "ok",
@@ -326,9 +333,9 @@
       ]
     },
     "sentiment": {
-      "heatIndex": 3,
-      "fearIndex": 65,
-      "heatStatus": "冷淡",
+      "heatIndex": 32,
+      "fearIndex": 68,
+      "heatStatus": "中性區間",
       "fearStatus": "未達恐慌門檻",
       "heatComponents": [
         {
@@ -341,6 +348,15 @@
           "weight": 0.4
         },
         {
+          "key": "daytrade",
+          "label": "當沖成交股數占比",
+          "value": 26.48,
+          "unit": "%",
+          "percentile": 75.64766839378238,
+          "samples": 193,
+          "weight": 0.4
+        },
+        {
           "key": "accounts",
           "label": "開戶總數月淨增率",
           "value": 0.24344680808301433,
@@ -350,14 +366,14 @@
           "weight": 0.2
         }
       ],
-      "heatDataStatus": "部分指標暫定",
-      "heatComponentCount": 2,
+      "heatDataStatus": "完整指標",
+      "heatComponentCount": 3,
       "fearComponents": [
         {
           "key": "breadth",
           "label": "下跌家數占比",
-          "value": 32.231261900640476,
-          "percentile": 77.720207253886,
+          "value": 35.09846102929009,
+          "percentile": 82.38341968911918,
           "samples": 193
         },
         {
@@ -3878,18 +3894,16 @@
       "date": "2026-12-21",
       "close": 39520.69,
       "changePct": 2.82,
-      "advance": 3915,
-      "decline": 1862,
-      "unchanged": 494,
-      "marginBalanceYi": 4240.0571,
-      "marginChangePct": 0.4819004390203663,
-      "daytradeSharePct": null,
+      "advance": 3922,
+      "decline": 2121,
+      "unchanged": 556,
+      "marginBalanceYi": null,
+      "marginChangePct": null,
+      "daytradeSharePct": 26.48,
       "accountMonth": "2026-11",
-      "heatIndex": 3,
-      "fearIndex": 65,
-      "breadthCoverage": "上市＋上櫃",
-      "marginPriorBalanceYi": 4219.72224,
-      "marginBalanceFinalized": false
+      "heatIndex": 32,
+      "fearIndex": 68,
+      "breadthCoverage": "上市＋上櫃"
     }
   ],
   "completeDailySamples": 120
