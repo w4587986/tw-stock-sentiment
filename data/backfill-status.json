@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T19:47:21.332Z",
-  "tradingDate": "2026-12-23",
+  "generatedAt": "2026-12-25T19:34:56.354Z",
+  "tradingDate": "2026-12-24",
   "targetCompleteDailySamples": 120,
   "completeDailySamples": 120,
-  "historyRows": 198,
+  "historyRows": 199,
   "accountMonths": 25,
   "fetchedDates": 0,
   "skippedIndexDates": 0,
