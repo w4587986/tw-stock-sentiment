@@ -3570,5 +3570,22 @@
     "heatIndex": 41,
     "fearIndex": 66,
     "breadthCoverage": "上市＋上櫃"
+  },
+  {
+    "date": "2026-12-30",
+    "close": 39075.91,
+    "changePct": 0.78,
+    "advance": 2888,
+    "decline": 2962,
+    "unchanged": 649,
+    "marginBalanceYi": 4202.6885,
+    "marginChangePct": 0.41725470249158736,
+    "daytradeSharePct": 26.23,
+    "accountMonth": "2026-11",
+    "heatIndex": 30,
+    "fearIndex": 73,
+    "breadthCoverage": "上市＋上櫃",
+    "marginPriorBalanceYi": 4185.22545,
+    "marginBalanceFinalized": false
   }
 ]
