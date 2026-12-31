@@ -198,5 +198,13 @@
     "age20to30SharePct": 13.27641697826753,
     "netChangeAccounts": 36097,
     "netChangePct": 0.24344680808301433
+  },
+  {
+    "month": "2026-12",
+    "totalAccounts": 14906690,
+    "age20to30Accounts": 1985411,
+    "age20to30SharePct": 13.31892593191379,
+    "netChangeAccounts": 43124,
+    "netChangePct": 0.29013226032030826
   }
 ]

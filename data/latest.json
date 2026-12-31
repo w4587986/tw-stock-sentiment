@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:41:16.270Z",
+  "generatedAt": "2026-12-31T20:47:59.148Z",
   "tradingDate": "2026-12-30",
   "sources": {
     "index": {
@@ -33,16 +33,16 @@
     "tpex": {
       "label": "上櫃股票收盤行情",
       "status": "ok",
-      "records": 13862,
+      "records": 13731,
       "endpoint": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes",
       "message": "由 GitHub Actions 伺服器端取得"
     },
     "marginSummary": {
       "label": "上市融資餘額彙總",
-      "status": "ok",
+      "status": "stale",
       "records": 1,
       "endpoint": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=html&selectType=MS",
-      "message": "融資金額(仟元)彙總列；今日餘額可能於次日調整，前日餘額為較完整確認值。"
+      "message": "來源日期 2026-12-31 與指數交易日 2026-12-30 不一致"
     },
     "daytradeSummary": {
       "label": "上市當沖市場統計",
@@ -55,7 +55,7 @@
       "label": "投資人開戶統計",
       "status": "ok",
       "records": 1,
-      "endpoint": "https://www.twse.com.tw/zh/trading/statistics/list02-264.html?date=20261101",
+      "endpoint": "https://www.twse.com.tw/zh/trading/statistics/list02-264.html?date=20261201",
       "message": "每月累計開戶帳戶數；月淨增減是相鄰月份累計值差額，不等於當月新開戶毛額或獨立投資人數。"
     }
   },
@@ -67,10 +67,10 @@
       "changePct": 0.78
     },
     "breadth": {
-      "advance": 2888,
-      "decline": 2962,
-      "unchanged": 649,
-      "total": 6499,
+      "advance": 3383,
+      "decline": 2393,
+      "unchanged": 693,
+      "total": 6469,
       "coverage": "上市＋上櫃",
       "listed": {
         "market": "上市",
@@ -81,24 +81,25 @@
       },
       "otc": {
         "market": "上櫃",
-        "advance": 2227,
-        "decline": 2396,
-        "unchanged": 470,
-        "examined": 5093
+        "advance": 2722,
+        "decline": 1827,
+        "unchanged": 514,
+        "examined": 5063
       }
     },
     "margin": {
       "status": "ok",
       "label": "上市融資餘額彙總",
       "endpoint": "https://www.twse.com.tw/exchangeReport/MI_MARGN?response=html&selectType=MS",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "unit": "新臺幣億元",
-      "todayBalanceYi": 4202.6885,
-      "priorBalanceYi": 4185.22545,
-      "deltaYi": 17.46305,
-      "deltaPct": 0.41725470249158736,
+      "todayBalanceYi": 4218.8097,
+      "priorBalanceYi": 4202.6885,
+      "deltaYi": 16.1212,
+      "deltaPct": 0.3835925503401061,
       "quantityRowAvailable": true,
-      "message": "融資金額(仟元)彙總列；今日餘額可能於次日調整，前日餘額為較完整確認值。"
+      "message": "融資金額(仟元)彙總列；今日餘額可能於次日調整，前日餘額為較完整確認值。",
+      "stale": true
     },
     "daytrade": {
       "status": "ok",
@@ -111,22 +112,22 @@
       "buyAmountSharePct": 49.59,
       "sellAmount": 236116864770,
       "sellAmountSharePct": 49.7,
-      "records": 23,
+      "records": 24,
       "message": "採證交所當沖市場統計表；成交股數占比與買賣成交金額占比分開呈現。"
     },
     "accounts": {
       "status": "ok",
       "label": "投資人開戶統計",
-      "month": "2026-11",
-      "totalAccounts": 14863566,
-      "age20to30Accounts": 1973349,
-      "age20to30SharePct": 13.27641697826753,
-      "previousMonth": "2026-10",
-      "previousTotalAccounts": 14827469,
-      "netChangeAccounts": 36097,
-      "netChangePct": 0.24344680808301433,
-      "netChange20to30": 23491,
-      "endpoint": "https://www.twse.com.tw/zh/trading/statistics/list02-264.html?date=20261101",
+      "month": "2026-12",
+      "totalAccounts": 14906690,
+      "age20to30Accounts": 1985411,
+      "age20to30SharePct": 13.31892593191379,
+      "previousMonth": "2026-11",
+      "previousTotalAccounts": 14863566,
+      "netChangeAccounts": 43124,
+      "netChangePct": 0.29013226032030826,
+      "netChange20to30": 12062,
+      "endpoint": "https://www.twse.com.tw/zh/trading/statistics/list02-264.html?date=20261201",
       "message": "每月累計開戶帳戶數；月淨增減是相鄰月份累計值差額，不等於當月新開戶毛額或獨立投資人數。",
       "history": [
         {
@@ -328,12 +329,20 @@
           "age20to30SharePct": 13.27641697826753,
           "netChangeAccounts": 36097,
           "netChangePct": 0.24344680808301433
+        },
+        {
+          "month": "2026-12",
+          "totalAccounts": 14906690,
+          "age20to30Accounts": 1985411,
+          "age20to30SharePct": 13.31892593191379,
+          "netChangeAccounts": 43124,
+          "netChangePct": 0.29013226032030826
         }
       ]
     },
     "sentiment": {
-      "heatIndex": 30,
-      "fearIndex": 73,
+      "heatIndex": 31,
+      "fearIndex": 72,
       "heatStatus": "中性區間",
       "fearStatus": "未達恐慌門檻",
       "heatComponents": [
@@ -358,10 +367,10 @@
         {
           "key": "accounts",
           "label": "開戶總數月淨增率",
-          "value": 0.24344680808301433,
+          "value": 0.29013226032030826,
           "unit": "%",
-          "percentile": 9.090909090909092,
-          "samples": 22,
+          "percentile": 13.043478260869565,
+          "samples": 23,
           "weight": 0.2
         }
       ],
@@ -371,8 +380,8 @@
         {
           "key": "breadth",
           "label": "下跌家數占比",
-          "value": 50.63247863247863,
-          "percentile": 93.93939393939394,
+          "value": 41.43005540166205,
+          "percentile": 92.42424242424242,
           "samples": 198
         },
         {
@@ -385,14 +394,14 @@
       ],
       "dailySamples": 201,
       "completeDailySamples": 120,
-      "accountMonths": 25,
+      "accountMonths": 26,
       "targetCompleteDailySamples": 120,
       "backfillStatus": "completed",
       "methodology": "群眾過熱：融資餘額20個有效交易觀測值變化、上市當沖成交股數占比、開戶總數月淨增率的歷史百分位加權；未齊備時僅在至少兩項有效指標下重整權重，並標示為部分指標暫定。融資歷史只採用次一交易日「前日餘額」校正後的數值。恐慌：上市＋上櫃下跌家數占比與指數單日跌幅的歷史百分位平均。每日比較至少60筆歷史樣本；開戶成長率至少12個前期月度樣本。"
     }
   },
   "historyCount": 201,
-  "accountHistoryCount": 25,
+  "accountHistoryCount": 26,
   "history": [
     {
       "date": "2026-03-05",
@@ -3970,18 +3979,16 @@
       "date": "2026-12-30",
       "close": 39075.91,
       "changePct": 0.78,
-      "advance": 2888,
-      "decline": 2962,
-      "unchanged": 649,
-      "marginBalanceYi": 4202.6885,
-      "marginChangePct": 0.41725470249158736,
+      "advance": 3383,
+      "decline": 2393,
+      "unchanged": 693,
+      "marginBalanceYi": null,
+      "marginChangePct": null,
       "daytradeSharePct": 26.23,
-      "accountMonth": "2026-11",
-      "heatIndex": 30,
-      "fearIndex": 73,
-      "breadthCoverage": "上市＋上櫃",
-      "marginPriorBalanceYi": 4185.22545,
-      "marginBalanceFinalized": false
+      "accountMonth": "2026-12",
+      "heatIndex": 31,
+      "fearIndex": 72,
+      "breadthCoverage": "上市＋上櫃"
     }
   ],
   "completeDailySamples": 120
